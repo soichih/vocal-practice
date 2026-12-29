@@ -3,6 +3,8 @@
 An Android app for daily singing warm-ups. Six exercises, each moving up and down through the keys
 with a piano, and a display that shows how close your voice is to each note.
 
+<img src="docs/screenshot.png" alt="Vocal Practice home screen with six warm-up exercises" width="320">
+
 Each exercise starts by playing one run of the pattern from a real lesson, then your turn begins.
 "Skip demo" goes straight to practice. "Hear my lesson" plays more runs of the same exercise.
 
@@ -15,6 +17,12 @@ and the sound stays on the phone.
 
 Version 6.1 is signed with a new key. If you have an earlier version, uninstall it first. That
 erases its practice history and settings.
+
+## Privacy
+
+The app keeps everything on the phone. It has no account, no analytics and no network access, and
+the microphone is only used for the live pitch display. Nothing is recorded or sent anywhere.
+Practice history and settings stay in the app's own storage.
 
 ## How it works
 
@@ -36,3 +44,11 @@ To try it in a browser:
 Needs `python3`, `zipalign`, `apksigner` and a signing key:
 
     KEYSTORE=key.p12 KEYSTORE_PASS_FILE=pass ./build.sh
+
+The key and its password file stay out of git (see `.gitignore`). Android only updates an
+installed app when it is signed with the same key, so keep a backup of it.
+
+## License
+
+MIT, see [LICENSE](LICENSE). That covers the code and the audio, including the lesson clips, which
+are from my own recording.
