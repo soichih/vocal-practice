@@ -3,7 +3,10 @@
 An Android app for daily singing warm-ups. Six exercises, each moving up and down through the keys
 with a piano, and a display that shows how close your voice is to each note.
 
-<img src="docs/screenshot.png" alt="Vocal Practice home screen with six warm-up exercises" width="320">
+<p>
+  <img src="docs/screenshot.png" alt="Home screen with the six warm-up exercises" width="300">
+  <img src="docs/practice.png" alt="Practice screen: the notes of the exercise with the sung pitch traced over them" width="300">
+</p>
 
 Each exercise starts by playing one run of the pattern from a real lesson, then your turn begins.
 "Skip demo" goes straight to practice. "Hear my lesson" plays more runs of the same exercise.
